@@ -1,1 +1,8 @@
-nn
+![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/1%20get%20crop%20info.jpg)
+drop procedure if exists getcropinfo;![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/2%20drop%20.jpg)
+count![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/3%20count%20.jpg)
+in out ![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/4%20in%20out.jpg)
+if else ![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/5%20if%20else.jpg)
+function ![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/6%20functions.jpg)
+error handling ![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/7%20error%20handelling.jpg) 
+cursor ![](https://github.com/Nakulvelusamy/2303737724421021_DBMS/blob/main/8%20cursor.jpg)
